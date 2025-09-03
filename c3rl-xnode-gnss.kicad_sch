@@ -1,0 +1,431 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "92134a96-ca57-459b-9e12-b9bdef263970")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 95.25 40.64)
+		(size 30.48 17.78)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "29be6d94-2169-44ef-afe2-493f199aab0c")
+		(property "Sheetname" "indication"
+			(at 95.25 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "indication.kicad_sch"
+			(at 95.25 59.0046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163.83 36.83)
+		(size 20.32 15.24)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3fc8c6fc-d7e0-4e8d-aafd-de36500c71aa")
+		(property "Sheetname" "connectors"
+			(at 163.83 36.1184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "connectors.kicad_sch"
+			(at 163.83 52.6546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 143.51 109.22)
+		(size 29.21 12.7)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5b29be08-a84b-4933-bcd7-fd030ef95080")
+		(property "Sheetname" "gnss"
+			(at 143.51 108.5084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gnss.kicad_sch"
+			(at 143.51 122.5046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 68.58)
+		(size 26.67 16.51)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5b7e3bb2-9645-4e87-a5e1-ea339334e573")
+		(property "Sheetname" "mcu"
+			(at 85.09 67.8684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 85.09 85.6746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 207.01 106.68)
+		(size 25.4 13.97)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "62ec52e1-7243-4b06-bb43-90eef6e3232a")
+		(property "Sheetname" "crypto"
+			(at 207.01 105.9684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "crypto.kicad_sch"
+			(at 207.01 121.2346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 140.97)
+		(size 45.72 17.78)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6f65cb7d-c3f3-483f-93a9-691b9217f119")
+		(property "Sheetname" "power"
+			(at 85.09 140.2584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 85.09 159.3346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 142.24)
+		(size 25.4 11.43)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9657505c-96db-4c0a-8bb4-a67e2749a960")
+		(property "Sheetname" "sensors"
+			(at 151.13 141.5284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensors.kicad_sch"
+			(at 151.13 154.2546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 142.24 73.66)
+		(size 29.21 15.24)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ac222b4c-1e5c-4116-b0e8-9d77bbf5b0fb")
+		(property "Sheetname" "cellular"
+			(at 142.24 72.9484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cellular.kicad_sch"
+			(at 142.24 89.4846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 209.55 71.12)
+		(size 25.4 12.7)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e5620abb-fc39-44d8-bb90-0e68817f2c38")
+		(property "Sheetname" "sdcard"
+			(at 209.55 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sdcard.kicad_sch"
+			(at 209.55 84.4046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 104.14)
+		(size 33.02 17.78)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f2a5f772-1e93-4c58-8b42-968a004f3ec8")
+		(property "Sheetname" "wifi-ble"
+			(at 71.12 103.4284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "wifi-ble.kicad_sch"
+			(at 71.12 122.5046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 29.21 146.05)
+		(size 21.59 11.43)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f4df0ee8-c7c1-4ce6-b0a2-a3456fc9840c")
+		(property "Sheetname" "eeprom"
+			(at 29.21 145.3384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "eeprom.kicad_sch"
+			(at 29.21 158.0646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "c3rl-xnode-gnss"
+				(path "/92134a96-ca57-459b-9e12-b9bdef263970"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
